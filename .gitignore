@@ -1,0 +1,19 @@
+# Compiled executable & build outputs
+ScreenOff.exe
+*.pdb
+*.zip
+bin/
+obj/
+dist/
+
+# Visual Studio / IDE metadata
+.vs/
+*.user
+*.suo
+*.cache
+
+# Logs & OS artifacts
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
