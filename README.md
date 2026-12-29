@@ -6,7 +6,7 @@
 ![Runtime](https://img.shields.io/badge/.NET%20Framework-4.x%20(Built--in)-512BD4)
 ![Size](https://img.shields.io/badge/Binary-~85%20KB-success)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-[![Release](https://img.shields.io/github/v/release/ProjetNice/ScreenOff)](https://github.com/ProjetNice/ScreenOff/releases/latest)
+[![Release](https://img.shields.io/github/v/release/0xKonala/ScreenOff)](https://github.com/0xKonala/ScreenOff/releases/latest)
 
 专为 **Windows 11 现代待机（S0）笔记本** 打造的轻量级系统托盘息屏工具。适合长时间运行 **AI 训练、模型推理、编译或自动化脚本** 时彻底关闭物理屏幕，同时保持系统 100% 在线不休眠，并且**晃动鼠标/触控板不会误亮屏，仅按下键盘任意键才会恢复显示**。
 
@@ -57,7 +57,7 @@ flowchart LR
 
 ### 方式一：下载预编译版本（推荐）
 
-1. 前往 [Releases](https://github.com/ProjetNice/ScreenOff/releases/latest) 下载 `ScreenOff-v1.0.0-win-x64.zip` 并解压到任意目录。
+1. 前往 [Releases](https://github.com/0xKonala/ScreenOff/releases/latest) 下载 `ScreenOff-v1.0.0-win-x64.zip` 并解压到任意目录。
 2. 双击运行 `ScreenOff.exe`，右下角系统托盘会出现深色显示器新月图标。
 3. **首次使用虚拟副屏模式**：单击托盘图标或按 `Ctrl + Alt + O`，若尚未安装驱动，会弹窗提示是否一键安装微软 WHQL 认证的官方 Parsec 虚拟显示器驱动（`parsec-vdd-0.45.0.0.exe`，约 500 KB，自动校验数字签名），点击“是”并在 UAC 弹窗中确认即可。
    - 也可以随时右键托盘图标选择 **“一键安装虚拟显示器驱动...”**，或在终端执行：
@@ -70,7 +70,7 @@ flowchart LR
 只需要 Windows 10/11 系统自带的 PowerShell 与 `.NET Framework 4.x`（`csc.exe`）：
 
 ```powershell
-git clone https://github.com/ProjetNice/ScreenOff.git
+git clone https://github.com/0xKonala/ScreenOff.git
 cd ScreenOff
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
